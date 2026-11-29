@@ -13,6 +13,10 @@ int square(int a) {
     return a * a;
 }
 
+int sub(int a, int b) {
+    return a - b;
+}
+
 int main() {
     int x = adsum_two(2, 3);
     int y = multiply(2, 3);
