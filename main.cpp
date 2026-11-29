@@ -15,6 +15,8 @@ int square(int a) {
 
 int main() {
     int x = add(2, 3);
+    int y = multiply(2, 3);
+    cout << y << endl;
     cout << x << endl;
     return 0;
 
