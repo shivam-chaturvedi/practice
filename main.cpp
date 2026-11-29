@@ -1,7 +1,7 @@
 #include <iostream>
 using namespace std;
 
-int add(int a, int b) {
+int plus(int a, int b) {
     return a + b;
 }
 
